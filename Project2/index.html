@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Missoula Community Life</title>
+  <meta name="description" content="Find arts, games, history, outdoor places, and local businesses in Missoula. Choose an interest and plan your next outing.">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="style/style.css">
+  <script src="scripts/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- Shared header and navigation component. -->
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="index.html"><img src="images/mark.svg" width="44" height="44" alt=""><span>Missoula<br><span class="brand-subtitle">Community Life</span></span></a>
+  <nav aria-label="Main navigation"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="explore.html">Explore</a></li><li><a href="about.html">About</a></li></ul></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<!-- UNIFIED LAYOUT: intro, newcomer guide, and activity cards share one Grid. -->
+<div class="home-layout">
+<section class="community-intro" aria-labelledby="home-title">
+  <img src="images/missoula.jpg" alt="Clark Fork River with trees, downtown buildings, and hills beyond" width="960" height="720">
+  <div class="intro-copy"><p class="eyebrow">A local guide for curious people</p>
+    <h1 id="home-title">Find something to do in Missoula.</h1>
+    <p>Art, games, a little history, or a walk by the river. Find local activities that fit your interests and budget.</p>
+    <a class="button" href="explore.html">Explore activities</a>
+  </div>
+</section>
+<aside class="starter-guide" aria-labelledby="starter-title">
+  <p class="eyebrow">Start here</p><h2 id="starter-title">New to Missoula?</h2><p>Pick an interest and make a little room for something new.</p>
+  <div class="preview-list">
+    <a class="preview-flexible" href="explore.html?interest=arts#activities-title"><img src="images/arts.svg" width="40" height="40" alt=""><span><strong>An afternoon of art</strong><span>A free downtown museum visit.</span></span></a>
+    <a class="preview-flexible" href="explore.html?interest=gaming#activities-title"><img src="images/gaming.svg" width="40" height="40" alt=""><span><strong>Find your next game</strong><span>Meet the local tabletop scene.</span></span></a>
+    <a class="preview-flexible" href="explore.html?interest=outdoors#activities-title"><img src="images/outdoors.svg" width="40" height="40" alt=""><span><strong>Follow the river</strong><span>Start with a riverfront walk.</span></span></a>
+  </div>
+</aside>
+<section class="featured-section" aria-labelledby="featured-title"><div class="section-heading"><div><h2 id="featured-title">A few places to start</h2><p>Three different ways to spend an afternoon.</p></div><a href="explore.html">See all activities</a></div>
+<div class="activity-grid"><article class="activity-card" id="arts" data-interest="arts" data-budget="free" data-area="downtown" data-access="confirmed">
+  <div class="card-category"><img src="images/arts.svg" width="48" height="48" alt=""><span>Arts</span></div>
+  <div class="card-copy"><h3>Missoula Art Museum</h3><p>Explore contemporary art in a downtown museum with free admission.</p>
+  <dl><dt>Location</dt><dd>335 Pattee Street</dd><dt>Cost</dt><dd>Free admission</dd></dl>
+  <a href="https://www.missoulaartmuseum.org/plan-your-visit">Plan a museum visit</a></div>
+</article><article class="activity-card" id="outdoors" data-interest="outdoors" data-budget="free" data-area="downtown" data-access="check">
+  <div class="card-category"><img src="images/outdoors.svg" width="48" height="48" alt=""><span>Outdoors</span></div>
+  <div class="card-copy"><h3>Riverfront Trails</h3><p>Walk beside the Clark Fork and explore the parks connected by the riverfront paths.</p>
+  <dl><dt>Location</dt><dd>Downtown, along both riverbanks</dd><dt>Cost</dt><dd>No trail admission fee</dd></dl>
+  <a href="https://www.ci.missoula.mt.us/2209/Riverfront-Trails">View trail information</a></div>
+</article><article class="activity-card" id="history" data-interest="history" data-budget="conditional" data-area="southwest" data-access="check">
+  <div class="card-category"><img src="images/history.svg" width="48" height="48" alt=""><span>History</span></div>
+  <div class="card-copy"><h3>Historical Museum at Fort Missoula</h3><p>Explore local history through museum exhibits and the historic grounds.</p>
+  <dl><dt>Location</dt><dd>3400 Captain Rawn Way</dd><dt>Cost</dt><dd>Free for Missoula County residents; other admission rates apply</dd></dl>
+  <a href="https://fortmissoulamuseum.org/visit/">Plan a history visit</a></div>
+</article></div></section>
+</div>
+<section class="visit-note"><h2>Keep up with what’s happening</h2><p>Looking for a scheduled activity? Browse <a href="https://www.missoulapubliclibrary.org/">library programs</a>, check <a href="https://musecomics.com/">Muse’s game events</a>, or follow the local event searches below. Confirm dates and registration with the organizer.</p></section>
+</main>
+<!-- Shared footer component. These social links search for local events. -->
+<footer class="site-footer"><div class="footer-inner">
+  <p>Missoula Community Life <span class="small">/ John Weber</span></p>
+  <a href="about.html">About this guide</a>
+</div><div class="footer-details"><nav class="social-links" aria-label="Find Missoula event posts"><span>Find local event posts:</span><a href="https://www.facebook.com/search/top?q=Missoula%20Events">Facebook</a><a href="https://www.instagram.com/explore/search/keyword/?q=Missoula%20Events">Instagram</a><a href="https://www.tiktok.com/search?q=Missoula%20Events">TikTok</a><a href="https://bsky.app/search?q=Missoula%20Events">Bluesky</a></nav>
+<p class="small">&copy; <span data-year>2026</span> John Weber. Student project; not an official city website. <a href="about.html#credits">Image credits</a></p></div></footer>
+</body>
+</html>

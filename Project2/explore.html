@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore | Missoula Community Life</title>
+  <meta name="description" content="Browse six Missoula places by interest, cost, area, and access information, with direct links to each official website.">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="style/style.css">
+  <script src="scripts/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- Shared header and navigation component. -->
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="index.html"><img src="images/mark.svg" width="44" height="44" alt=""><span>Missoula<br><span class="brand-subtitle">Community Life</span></span></a>
+  <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="explore.html" aria-current="page">Explore</a></li><li><a href="about.html">About</a></li></ul></nav>
+</div></header>
+<main id="main" tabindex="-1"><header class="page-heading"><p class="eyebrow">Find your next outing</p><h1>Explore Missoula</h1><p>Compare interests, locations, and costs, then follow the official links to plan your visit.</p></header>
+<section aria-labelledby="activities-title"><h2 id="activities-title">Local activities</h2><form id="activity-filters" class="activity-filters" aria-label="Filter local activities" hidden>
+<div class="filter-field"><label for="interest">Interest</label><select id="interest" name="interest"><option value="">All interests</option><option value="arts">Arts</option><option value="gaming">Gaming</option><option value="outdoors">Outdoors</option><option value="history">History</option><option value="local-businesses">Local businesses</option><option value="library">Arts &amp; learning</option></select></div>
+<div class="filter-field"><label for="budget">Cost</label><select id="budget" name="budget"><option value="">All costs</option><option value="free">Free admission</option><option value="conditional">Free for county residents</option><option value="varies">Check activity fees</option></select></div>
+<div class="filter-field"><label for="area">Area</label><select id="area" name="area"><option value="">All areas</option><option value="downtown">Downtown / riverfront</option><option value="midtown">Midtown</option><option value="southwest">Southwest Missoula</option></select></div>
+<div class="filter-field"><label for="access">Access information</label><select id="access" name="access"><option value="">All places</option><option value="confirmed">Wheelchair access confirmed</option><option value="check">Contact venue / check route</option></select></div>
+<button class="button button-secondary" type="reset">Reset filters</button></form>
+<p class="small">Access information describes what has been confirmed for this guide. An unconfirmed listing does not mean a place is inaccessible.</p>
+<p id="results-count" role="status" aria-live="polite">6 places to explore</p>
+<p id="no-results" class="visit-note" hidden>No places match this combination. Try another interest, area, or cost, or use Reset filters.</p><div class="activity-grid" id="activity-list"><article class="activity-card" id="arts" data-interest="arts" data-budget="free" data-area="downtown" data-access="confirmed">
+  <div class="card-category"><img src="images/arts.svg" width="48" height="48" alt=""><span>Arts</span></div>
+  <div class="card-copy"><h3>Missoula Art Museum</h3><p>Explore contemporary art in a downtown museum with free admission.</p>
+  <dl><dt>Location</dt><dd>335 Pattee Street</dd><dt>Cost</dt><dd>Free admission</dd><dt>Access & planning</dt><dd>Wheelchair access, push-button doors, and an elevator to all floors.</dd></dl>
+  <a href="https://www.missoulaartmuseum.org/plan-your-visit">Plan a museum visit</a></div>
+</article><article class="activity-card" id="gaming" data-interest="gaming" data-budget="varies" data-area="midtown" data-access="check">
+  <div class="card-category"><img src="images/gaming.svg" width="48" height="48" alt=""><span>Gaming</span></div>
+  <div class="card-copy"><h3>Muse Comics &amp; Games</h3><p>Find comics, tabletop games, and opportunities to play with other local gamers.</p>
+  <dl><dt>Location</dt><dd>1940 Harve Avenue</dd><dt>Cost</dt><dd>Event fees vary; check with the store</dd><dt>Access & planning</dt><dd>Contact the store about step-free entry, seating, and game-room access.</dd></dl>
+  <a href="https://musecomics.com/">See games and events</a></div>
+</article><article class="activity-card" id="outdoors" data-interest="outdoors" data-budget="free" data-area="downtown" data-access="check">
+  <div class="card-category"><img src="images/outdoors.svg" width="48" height="48" alt=""><span>Outdoors</span></div>
+  <div class="card-copy"><h3>Riverfront Trails</h3><p>Walk beside the Clark Fork and explore the parks connected by the riverfront paths.</p>
+  <dl><dt>Location</dt><dd>Downtown, along both riverbanks</dd><dt>Cost</dt><dd>No trail admission fee</dd><dt>Access & planning</dt><dd>Check route surfaces, slopes, weather, and closures before choosing a path.</dd></dl>
+  <a href="https://www.ci.missoula.mt.us/2209/Riverfront-Trails">View trail information</a></div>
+</article><article class="activity-card" id="history" data-interest="history" data-budget="conditional" data-area="southwest" data-access="check">
+  <div class="card-category"><img src="images/history.svg" width="48" height="48" alt=""><span>History</span></div>
+  <div class="card-copy"><h3>Historical Museum at Fort Missoula</h3><p>Explore local history through museum exhibits and the historic grounds.</p>
+  <dl><dt>Location</dt><dd>3400 Captain Rawn Way</dd><dt>Cost</dt><dd>Free for Missoula County residents; other admission rates apply</dd><dt>Access & planning</dt><dd>Grounds are free; outbuildings open seasonally. Ask about access to specific buildings.</dd></dl>
+  <a href="https://fortmissoulamuseum.org/visit/">Plan a history visit</a></div>
+</article><article class="activity-card" id="local-businesses" data-interest="local-businesses" data-budget="varies" data-area="downtown" data-access="check">
+  <div class="card-category"><img src="images/local-businesses.svg" width="48" height="48" alt=""><span>Local businesses</span></div>
+  <div class="card-copy"><h3>Fact &amp; Fiction</h3><p>Browse an independent downtown bookstore and look for readings and book events.</p>
+  <dl><dt>Location</dt><dd>220 North Higgins Avenue</dd><dt>Cost</dt><dd>Books and event costs vary</dd><dt>Access & planning</dt><dd>Contact the bookstore about entry, aisle space, and seating for your chosen event.</dd></dl>
+  <a href="https://factandfictionbooks.com/">Visit the bookstore</a></div>
+</article><article class="activity-card" id="library" data-interest="library" data-budget="varies" data-area="downtown" data-access="check">
+  <div class="card-category"><img src="images/library.svg" width="48" height="48" alt=""><span>Arts &amp; learning</span></div>
+  <div class="card-copy"><h3>Missoula Public Library</h3><p>Explore books, community programs, and activities listed on the library calendar.</p>
+  <dl><dt>Location</dt><dd>455 East Main Street</dd><dt>Cost</dt><dd>Check the selected program for fees and registration</dd><dt>Access & planning</dt><dd>Ask library staff about accommodations for the program you plan to attend.</dd></dl>
+  <a href="https://www.missoulapubliclibrary.org/">Explore library programs</a></div>
+</article></div></section>
+<aside class="visit-note"><h2>Before you go</h2><p>Hours, fees, registration, and access arrangements can change. Use each venue’s official website for current information and contact them with specific access questions. For outdoor visits, check weather and trail conditions.</p></aside></main>
+<!-- Shared footer component. These social links search for local events. -->
+<footer class="site-footer"><div class="footer-inner">
+  <p>Missoula Community Life <span class="small">/ John Weber</span></p>
+  <a href="about.html">About this guide</a>
+</div><div class="footer-details"><nav class="social-links" aria-label="Find Missoula event posts"><span>Find local event posts:</span><a href="https://www.facebook.com/search/top?q=Missoula%20Events">Facebook</a><a href="https://www.instagram.com/explore/search/keyword/?q=Missoula%20Events">Instagram</a><a href="https://www.tiktok.com/search?q=Missoula%20Events">TikTok</a><a href="https://bsky.app/search?q=Missoula%20Events">Bluesky</a></nav>
+<p class="small">&copy; <span data-year>2026</span> John Weber. Student project; not an official city website. <a href="about.html#credits">Image credits</a></p></div></footer>
+</body>
+</html>

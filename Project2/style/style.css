@@ -1,0 +1,107 @@
+/* Missoula Community Life - Project2
+   CONTENTS: Setup | Navigation | Unified home layout | Previews | Cards |
+   Filters | About and notices | Footer | Tablet | Mobile
+   Shared components adapted from Assignment7. */
+/* ---------- SETUP ---------- */
+:root { --ink:#243b3a; --green:#1c665e; --paper:#f7f5ef; --line:#cbd4ce; --white:#fff; --soft:#e3ece6; --accent:#a64b24; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:Arial,Helvetica,sans-serif; font-size:1rem; line-height:1.65; }
+h1,h2,h3 { line-height:1.2; margin:0 0 1rem; }
+h1 { font-size:clamp(2rem,3.4vw,3.1rem); letter-spacing:-.025em; }
+h2 { font-size:1.7rem; } h3 { font-size:1.25rem; }
+p { margin:0 0 1rem; }
+a { color:var(--green); text-underline-offset:4px; overflow-wrap:anywhere; }
+a:hover { text-decoration-thickness:2px; }
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+main:focus { outline:none; }
+img { display:block; max-width:100%; height:auto; }
+[hidden] { display:none !important; } /* Required so component display rules respect filtering. */
+section[id],article[id],h2[id] { scroll-margin-top:1rem; }
+.skip-link { position:absolute; top:-100px; left:1rem; padding:.6rem 1rem; background:white; z-index:5; }
+.skip-link:focus { top:1rem; }
+main { width:min(1120px,calc(100% - 3rem)); margin:2rem auto 3rem; }
+.eyebrow { color:var(--green); text-transform:uppercase; letter-spacing:.08em; font-size:.875rem; font-weight:bold; }
+.small { font-size:.875rem; }
+.button { display:inline-block; width:fit-content; background:var(--green); color:white; padding:.75rem 1.2rem; text-decoration:none; border:1px solid var(--green); border-radius:4px; font:inherit; font-weight:bold; cursor:pointer; }
+.button:hover { background:#124b45; }
+/* ---------- NAVIGATION: reusable Flexbox component ---------- */
+.site-header { background:white; border-bottom:1px solid var(--line); }
+.header-inner,.footer-inner { max-width:1168px; margin:auto; padding:1.2rem 1.5rem; display:flex; align-items:center; justify-content:space-between; gap:1.5rem; flex-wrap:wrap; }
+.brand { display:flex; align-items:center; gap:.8rem; color:var(--ink); text-decoration:none; font-size:1.3rem; font-weight:bold; line-height:1.2; }
+.brand img { flex:none; }
+.brand-subtitle { color:var(--green); font-size:1rem; }
+nav ul { display:flex; flex-wrap:wrap; list-style:none; gap:.4rem 1.5rem; padding:0; margin:0; }
+nav ul a { display:block; padding:.6rem 0; font-weight:bold; text-decoration:none; border-bottom:3px solid transparent; }
+nav ul a:hover,nav ul a[aria-current="page"] { border-color:var(--green); }
+/* ---------- UNIFIED HOME LAYOUT: Grid combines three component groups ---------- */
+.home-layout { display:grid; grid-template-columns:minmax(0,2.1fr) minmax(0,1fr); gap:1.5rem; align-items:stretch; }
+/* Nested Flexbox: the intro arranges image and text; copy stacks vertically. */
+.community-intro { display:flex; flex-direction:column; background:white; border:1px solid var(--line); border-radius:5px; overflow:hidden; }
+.community-intro>img { width:100%; aspect-ratio:2.1/1; object-fit:cover; }
+.intro-copy { display:flex; flex-direction:column; align-items:flex-start; gap:1rem; padding:1.75rem; }
+.intro-copy p,.intro-copy h1 { margin:0; }
+.starter-guide { padding:1.6rem; background:var(--soft); border-radius:5px; border-top:5px solid var(--green); }
+.starter-guide h2 { font-size:1.65rem; }
+.featured-section { grid-column:1/-1; padding-top:.75rem; }
+.section-heading { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:.5rem 1.5rem; margin-bottom:1.2rem; }
+.section-heading h2 { margin-bottom:.5rem; }.section-heading p { margin:0; }
+.section-heading>a { font-weight:bold; }
+/* ---------- FLEXIBLE PREVIEWS: respond to their container ---------- */
+.preview-list { display:flex; flex-direction:column; gap:1rem; }
+.preview-flexible { display:flex; align-items:flex-start; gap:.8rem; padding:1rem 0; border-top:1px solid #a6beb0; text-decoration:none; container-type:inline-size; }
+.preview-flexible img { width:40px; flex:none; }
+.preview-flexible>span { flex:1; min-width:0; }
+.preview-flexible strong { display:block; font-size:clamp(1rem,5cqi,1.15rem); line-height:1.35; }
+.preview-flexible span span { display:block; color:var(--ink); font-size:.9375rem; margin-top:.3rem; }
+.preview-flexible:hover strong { text-decoration:underline; }
+@container (min-width:400px) { .preview-flexible strong { font-size:1.2rem; } }
+/* ---------- ACTIVITY CARDS: reusable Grid and Flexbox ---------- */
+.activity-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem; }
+.activity-card { display:flex; flex-direction:column; background:white; border:1px solid var(--line); border-radius:5px; overflow:hidden; min-width:0; }
+.card-category { display:flex; gap:1rem; align-items:center; padding:1.25rem 1.4rem; background:var(--soft); color:var(--green); font-weight:bold; }
+.card-category img { width:48px; height:48px; flex:none; }
+.card-copy { padding:1.4rem; display:flex; flex-direction:column; flex:1; }
+.card-copy>a { margin-top:auto; padding-top:.5rem; font-weight:bold; }
+dl { margin:0 0 1rem; font-size:.9375rem; }
+dt { font-weight:bold; } dd { margin:0 0 .65rem; }
+/* ---------- FILTERS: Grid controls plus accessible native selects ---------- */
+.activity-filters { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; background:var(--soft); border:1px solid var(--line); padding:1.25rem; border-radius:5px; margin-bottom:1rem; }
+.filter-field { min-width:0; } label { display:block; font-weight:bold; margin-bottom:.35rem; }
+select { width:100%; min-height:46px; border:1px solid #6c817a; background:white url('../images/chevron.svg') no-repeat right .7rem center; background-size:12px; color:var(--ink); border-radius:3px; font:inherit; padding:.55rem 2rem .55rem .6rem; appearance:none; }
+.button-secondary { background:white; color:var(--green); padding:.5rem 1rem; grid-column:1/-1; }
+.button-secondary:hover { background:#f1f5f2; }
+#results-count { font-weight:bold; }
+/* ---------- ABOUT AND NOTICES ---------- */
+.page-heading { max-width:760px; margin:1rem 0 2rem; }
+.about-layout { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; }
+.text-section { padding:1.8rem; background:white; border:1px solid var(--line); border-radius:5px; }
+.text-section h2 { font-size:1.4rem; }.text-section p:last-child { margin:0; }
+.credits { margin-top:1.5rem; font-size:.9375rem; }
+.visit-note { margin-top:2rem; padding:1.5rem; background:var(--soft); border-left:4px solid var(--green); }
+.visit-note h2 { font-size:1.3rem; }.visit-note p { margin:0; }
+/* ---------- FOOTER ---------- */
+.site-footer { border-top:1px solid var(--line); background:white; }
+.footer-inner p { margin:0; }
+.footer-details { max-width:1168px; margin:auto; padding:0 1.5rem 1.25rem; }
+.footer-details>p { margin:1rem 0 0; }
+.social-links { display:flex; flex-wrap:wrap; gap:.5rem 1rem; font-size:.9375rem; }
+/* ---------- TABLET ---------- */
+@media (min-width:701px) and (max-width:1024px) {
+ .home-layout { grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); }
+ .starter-guide,.intro-copy { padding:1.2rem; }
+ .activity-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .activity-filters { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+/* ---------- MOBILE ---------- */
+@media (max-width:700px) {
+ main { width:calc(100% - 2rem); margin-top:1.25rem; }
+ .home-layout,.activity-grid,.about-layout { grid-template-columns:1fr; }
+ .header-inner { gap:1rem; padding:1rem; }
+ .header-inner nav { width:100%; }
+ .header-inner nav ul { justify-content:space-between; }
+ .community-intro>img { aspect-ratio:3/2; }
+ .intro-copy,.starter-guide,.text-section { padding:1.25rem; }
+ .activity-filters { grid-template-columns:repeat(2,minmax(0,1fr)); padding:1rem; }
+ .footer-inner,.footer-details { padding-left:1rem; padding-right:1rem; }
+}
+@media (max-width:400px) { .activity-filters { grid-template-columns:1fr; } }
