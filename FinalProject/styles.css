@@ -2,3 +2,14 @@
 @media(max-width:1000px){.container{width:calc(100% - 48px)}.hero-grid{gap:42px}.notebook{padding:26px 22px 26px 38px}.notebook h2{font-size:2.1rem}.brand{width:240px}nav ul{gap:20px}.about-hero,.booking-layout{gap:42px}.closing{padding:36px}.closing h2{font-size:2.4rem}.approach-grid{gap:45px}}
 @media(max-width:740px){.container{width:calc(100% - 36px)}.header-inner{flex-direction:column;gap:0;padding:12px 0 18px}.brand{width:240px}nav{width:100%}nav ul{justify-content:center;gap:24px}nav a{font-size:.82rem}nav .nav-book{padding:9px 12px}.hero-grid{grid-template-columns:1fr;padding-block:46px;gap:35px}.hero h1{font-size:3.75rem}.hero .lead{font-size:1.18rem}.study-scene{max-width:440px;width:100%;margin-inline:auto;padding:12px 16px 35px}.scene-label{margin-bottom:20px}.notebook{padding:25px 25px 28px 40px}.notebook h2{font-size:2.2rem}.notebook-top{margin-bottom:22px}.session-stamp{right:6px;padding:15px 22px}.section{padding-block:54px}.goal-grid{grid-template-columns:1fr;gap:34px}.goal-card{padding-top:22px}.goal-symbol{margin-bottom:10px}.goal-card p{max-width:520px}.closing{flex-direction:column;align-items:start;gap:28px;padding:30px 25px;margin-bottom:50px}.closing h2{font-size:2.1rem}.footer-inner{flex-wrap:wrap;gap:14px}.footer-inner p{order:3;width:100%}.footer-inner a{margin-left:auto}.about-hero{grid-template-columns:1fr;gap:36px}.john-panel{min-height:0;padding:28px}.john-monogram{font-size:7rem;padding:0 0 20px}.about-copy h1{font-size:3rem}.approach{margin-bottom:50px}.approach-grid{grid-template-columns:1fr;gap:26px}.booking-heading{padding-top:46px;padding-bottom:20px}.booking-heading h1{font-size:3.1rem}.booking-layout{grid-template-columns:1fr;gap:32px}.booking-card{padding:25px}.detail-list li{grid-template-columns:105px 1fr}.faq{grid-template-columns:1fr;gap:10px}.section-heading{margin-bottom:30px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}.button:hover{transform:none}}
+
+/* Personal photos */
+.john-portrait{margin:0;align-self:start;background:var(--mint)}
+.john-portrait img{display:block;width:100%;height:auto}
+.john-portrait figcaption{padding:18px 22px;font-size:.85rem}
+.personal-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px 40px}
+.river-portrait{display:block;width:100%;height:auto;grid-row:span 2;border-radius:3px}
+.personal-intro .button{justify-self:start}
+@media(max-width:740px){.personal-intro{grid-template-columns:1fr}.river-portrait{grid-row:auto}.john-portrait{max-width:440px;width:100%;margin-inline:auto}}
+
+.john-photos{align-self:start;display:grid;gap:28px}.fishing-photo{margin:0;max-width:300px;width:100%;justify-self:center}.fishing-photo img{display:block;width:100%;height:auto}.fishing-photo figcaption{padding:10px 0;font-size:.85rem;color:var(--muted)}
