@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>John Weber’s Web Design Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f6f8f5; color: #173447; font: 1rem/1.65 system-ui, sans-serif; }
+    .wrap { max-width: 70rem; width: calc(100% - 2rem); margin: auto; }
+    header { padding: 3rem 0; background: #122e40; color: #fff; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
+    h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 3rem); }
+    main { padding: 2.5rem 0; }
+    .activity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.25rem; }
+    .activity-card { display: flex; flex-direction: column; background: #fff; border: 1px solid #d8e1dc; border-top: 5px solid #5e8a75; border-radius: .35rem; }
+    .card-copy { display: flex; flex: 1; flex-direction: column; padding: 1.4rem; }
+    .card-copy h2 { margin: 0; }
+    .card-copy p { flex: 1; }
+    .card-copy a { align-self: flex-start; color: #194939; font-weight: 700; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #9d4b12; outline-offset: 4px; }
+    footer { border-top: 1px solid #d8e1dc; padding: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><h1>John Weber | Web Design Portfolio</h1></div></header>
+  <main class="wrap">
+    <div class="activity-grid">
+      <article class="activity-card"><div class="card-copy">
+        <h2>Wizard Tenkara</h2>
+        <p>An introduction to tenkara fishing, with a guide to getting started and an overview of the gear you need.</p>
+        <a href="../Assignment6/">Visit Wizard Tenkara</a>
+      </div></article>
+      <article class="activity-card"><div class="card-copy">
+        <h2>Missoula Community Life</h2>
+        <p>A guide to finding local activities and places to visit, with filters for interests, cost, area, and access information.</p>
+        <a href="../Project2/">Visit Missoula Community Life</a>
+      </div></article>
+      <article class="activity-card"><div class="card-copy">
+        <h2>Wizard Tutoring</h2>
+        <p>A site for university ESL students to meet me and learn about one-to-one online English practice.</p>
+        <a href="../FinalProject/">Visit Wizard Tutoring</a>
+      </div></article>
+    </div>
+  </main>
+  <footer><div class="wrap">© 2026 John Weber</div></footer>
+</body>
+</html>
